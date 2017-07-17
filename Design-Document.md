@@ -1,3 +1,5 @@
+# **Pre-Discord Implementation**
+
 # **Section 1: Purpose of the Project and Sub-Systems**  
   
 The overall purpose of this project is to implement the core functions of a simple database management system (DBMS) and test its functionality with real data. The DBMS we will be using is a c++ implementation of SQL and it will be based on relational algebra. The grammar for the data manipulation language is given to us in the project specification. The data we will use is the TAMU class schedule. The project is split up into two main phases. Phase One implements the DBMS and parses commands and queries into an abstract syntax tree using the parser generator, ANTLR 4. It also designs the interplay between the DBMS and C++ and implements this functionality using Test-Driven Design. Phase Two implements the database engine to actually carry out the commands and queries by traversing the abstract syntax tree sent to it from the parser and evaluating the nodes.
