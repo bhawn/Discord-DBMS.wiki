@@ -1,3 +1,4 @@
+# Pre-Discord Implementation
 Time Stamp     |    Name    |    Activity Description
 ---        |     ---    |            ---  
 6/20 4:00 P.M. |    Fayyaz  |    Discussing project   
